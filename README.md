@@ -28,8 +28,6 @@ Languages and Tools
 <details>
   <summary><b>Click me for repository navigation!</b></summary>
 
-[![Dashboard stats of @thinkgos](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=49174849&image_size=auto&color_scheme=dark)](https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=49174849)
-
 | Repository | Metadata | Description |
 |---|---|---|
 | [goup-rs](https://github.com/thinkgos/goup-rs) | ![GitHub Repo stars](https://img.shields.io/github/stars/thinkgos/goup-rs) ![GitHub top language](https://img.shields.io/github/languages/top/thinkgos/goup-rs) ![GitHub License](https://img.shields.io/github/license/thinkgos/goup-rs) ![GitHub Tag](https://img.shields.io/github/v/tag/thinkgos/goup-rs) | |
